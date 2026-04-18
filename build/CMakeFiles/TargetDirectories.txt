@@ -1,0 +1,3 @@
+/home/playtech/kuwahara_assignment/build/CMakeFiles/kuwahara.dir
+/home/playtech/kuwahara_assignment/build/CMakeFiles/edit_cache.dir
+/home/playtech/kuwahara_assignment/build/CMakeFiles/rebuild_cache.dir
